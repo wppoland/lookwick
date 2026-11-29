@@ -24,23 +24,23 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Marker accent colour', 'desc' => 'Custom colour for hotspot markers and the product-card add-to-cart button.'],
-            'pl' => ['title' => 'Galeria w kartach hotspotów', 'desc' => 'Wyświetlanie galerii zdjęć produktu jako karuzeli w kartach hotspotów (scroll-snap).'],
+            'pl' => ['title' => 'Kolor akcentu znaczników', 'desc' => 'Własny kolor znaczników hotspotów i przycisku dodawania do koszyka w karcie produktu.'],
         ],
         [
             'en' => ['title' => 'Gallery in hotspot cards', 'desc' => 'Display the WooCommerce product gallery as a swipeable slideshow (scroll-snap) inside hotspot cards.'],
-            'pl' => ['title' => 'Wiele scen zakupowych', 'desc' => 'Dodatkowe obrazy lookbooka z nawigacją zakładkami i hotspotami per obraz na sklepie.'],
+            'pl' => ['title' => 'Galeria w kartach hotspotów', 'desc' => 'Wyświetlanie galerii zdjęć produktu jako karuzeli w kartach hotspotów (scroll-snap).'],
         ],
         [
             'en' => ['title' => 'Multiple images per lookbook', 'desc' => 'Add extra shoppable images with tab navigation and per-image hotspots on the storefront.'],
-            'pl' => ['title' => 'Kolor akcentu znaczników', 'desc' => 'Własny kolor markerów i przycisku koszyka w hotspotach.'],
+            'pl' => ['title' => 'Wiele scen zakupowych', 'desc' => 'Dodatkowe obrazy lookbooka z nawigacją zakładkami i osobnymi hotspotami na każdym obrazie.'],
         ],
         [
-            'en' => ['title' => 'Video hotspots', 'desc' => 'Pin products onto a video frame, not just a still image (shipped).'],
-            'pl' => ['title' => 'Hotspoty na wideo', 'desc' => 'Przypięcie produktów do klatki wideo, nie tylko do nieruchomego obrazu (wdrożone).'],
+            'en' => ['title' => 'Video hotspots', 'desc' => 'Pin products onto a video frame, not just a still image.'],
+            'pl' => ['title' => 'Hotspoty na wideo', 'desc' => 'Przypięcie produktów do klatki wideo, nie tylko do nieruchomego obrazu.'],
         ],
         [
-            'en' => ['title' => 'Click analytics', 'desc' => 'Report on hotspot opens and product-card clicks, with no personal data (shipped).'],
-            'pl' => ['title' => 'Analityka kliknięć', 'desc' => 'Raporty o otwarciach hotspotów i kliknięciach kart produktów, bez danych osobowych (wdrożone).'],
+            'en' => ['title' => 'Click analytics', 'desc' => 'Report on hotspot opens and product-card clicks, with no personal data.'],
+            'pl' => ['title' => 'Analityka kliknięć', 'desc' => 'Raporty o otwarciach hotspotów i kliknięciach kart produktów, bez danych osobowych.'],
         ],
     ],
 ];
