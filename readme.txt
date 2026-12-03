@@ -1,6 +1,6 @@
 === Lookwick - Shoppable Lookbook for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, shoppable, hotspot, lookbook, product image
+Tags: lookbook, shoppable images, image hotspot, hotspot, product image
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
