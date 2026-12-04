@@ -146,6 +146,12 @@ Lookwick does not connect to any external service. It builds the shoppable image
 
 Lookwick is fully translatable and ships the `lookwick.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Lookwick stores its lookbooks (posts with product hotspots) and settings in your WordPress database; it holds no visitor data, sets no cookies and sends nothing off-site.
+
+Full details: [plogins.com/lookwick/privacy/](https://plogins.com/lookwick/privacy/)
+
 == Changelog ==
 
 = 1.3.14 =
