@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Lookbook - Shoppable Image Gallery for WooCommerce "
 "0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lookwick\n"
-"POT-Creation-Date: 2026-11-25T14:32:01+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:13+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:23:31+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -400,6 +400,12 @@ msgstr "Ver %s"
 #: templates/partials/lookbook-stage.php:211
 msgid "View product"
 msgstr "Ver producto"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:330
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid ""
 #~ "Set the lookbook image using the Featured image box, then add a hotspot "
