@@ -81,7 +81,8 @@ defined('ABSPATH') || exit;
                                 $productLabel = '';
                                 if ($productId > 0) {
                                     $product      = wc_get_product($productId);
-                                    $productLabel = $product instanceof \WC_Product
+                                    // Only name products the viewer may read: a contributor must not learn draft or private product names (a variation label carries its parent's name).
+                                    $productLabel = $product instanceof \WC_Product && current_user_can('read_post', $product->get_parent_id() ?: $productId) && current_user_can('read_post', $productId)
                                         ? wp_strip_all_tags($product->get_formatted_name())
                                         : '#' . $productId;
                                 }
