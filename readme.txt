@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.3.15
+Stable tag: 1.3.16
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,9 @@ Full details: [plogins.com/lookwick/privacy/](https://plogins.com/lookwick/priva
 
 == Changelog ==
 
+= 1.3.16 =
+* Security (low): the lookbook hotspot editor showed the name and SKU of draft, pending or private products to contributors who could not otherwise see them. Needed a contributor account that can edit its own lookbook.
+
 = 1.3.15 =
 * Security (low): a lookbook hotspot pointing at a product variation could show the name, image and price of a draft, private or password-protected parent product to visitors. Needed an author account that can publish lookbooks.
 
@@ -283,6 +286,9 @@ Full details: [plogins.com/lookwick/privacy/](https://plogins.com/lookwick/priva
 * Initial release: shoppable lookbooks with an image, product hotspots positioned by percentage, an accessible product-card popover, and a `[lookbook]` shortcode.
 
 == Upgrade Notice ==
+
+= 1.3.16 =
+Security release. A default installation is exposed only to logged-in contributors, who could read names of unpublished products in the lookbook editor. Update, nothing else to do.
 
 = 1.3.15 =
 Security release. A default installation is only exposed if an author pins a variation of an unpublished or password-protected product in a lookbook. Update, nothing else to do.
