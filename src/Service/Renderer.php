@@ -226,6 +226,12 @@ final class Renderer implements HasHooks
                 continue;
             }
 
+            // A variation stays 'publish' under a draft, private or password-protected parent.
+            $parentId = $product->get_parent_id() ?: $product->get_id();
+            if (get_post_status($parentId) !== 'publish' || post_password_required($parentId)) {
+                continue;
+            }
+
             $resolved[] = array_merge(
                 [
                     'x'          => $hotspot['x'],
